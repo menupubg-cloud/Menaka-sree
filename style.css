@@ -1,0 +1,149 @@
+body {
+
+  font-family: Arial, sans-serif;
+
+  background: #f4f4f9;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+  margin: 0;
+
+}
+
+.container {
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+  width: 350px;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  margin-bottom: 15px;
+
+}
+
+.input-section {
+
+  display: flex;
+
+  margin-bottom: 15px;
+
+}
+
+.input-section input {
+
+  flex: 1;
+
+  padding: 8px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 8px 0 0 8px;
+
+  outline: none;
+
+}
+
+.input-section button {
+
+  background: #007bff;
+
+  border: none;
+
+  color: white;
+
+  padding: 8px 15px;
+
+  border-radius: 0 8px 8px 0;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+.input-section button:hover {
+
+  background: #0056b3;
+
+}
+
+ul {
+
+  list-style: none;
+
+  padding: 0;
+
+}
+
+li {
+
+  background: #f1f1f1;
+
+  margin: 8px 0;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+li span {
+
+  flex: 1;
+
+  text-align: left;
+
+}
+
+button.edit, button.delete {
+
+  border: none;
+
+  padding: 5px 10px;
+
+  margin-left: 5px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+button.edit {
+
+  background: #ffc107;
+
+  color: black;
+
+}
+
+button.delete {
+
+  background: #dc3545;
+
+  color: white;
+
+}
